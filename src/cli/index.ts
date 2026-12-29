@@ -2,9 +2,9 @@
 import { Command, Option } from "commander";
 import Table from "cli-table3";
 import pc from "picocolors";
-import { pathToFileURL } from "node:url";
 import { IzmirClient, RequestOptions } from "../client.js";
 import { checkApiHealth } from "../common/monitoring/healthCheck.js";
+import { isEntrypoint } from "../common/utils/entrypoint.js";
 import { CKANPackage, CKANResource, ckan } from "../endpoints/ckan.js";
 import { IzmirAPI } from "../index.js";
 import { PACKAGE_VERSION } from "../version.js";
@@ -808,7 +808,7 @@ export function createProgram(
     return program;
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (isEntrypoint(import.meta.url)) {
     const controller = new AbortController();
     const onSignal = () => controller.abort();
     process.once("SIGINT", onSignal);
