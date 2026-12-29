@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [Conventional Commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [2.6.1](https://github.com/izmir-open-data/izmir-open-data-js/compare/v2.6.0...v2.6.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* **cli,mcp:** run bins when started through npm symlinks ([#46](https://github.com/izmir-open-data/izmir-open-data-js/issues/46)) ([e76d079](https://github.com/izmir-open-data/izmir-open-data-js/commit/e76d079de04e3e1cbf6cf9fbc6378da62ae007e8))
+
 ## [2.6.0](https://github.com/AtaCanYmc/izmir-open-data-js/compare/v2.5.0...v2.6.0) (2026-12-21)
 
 
