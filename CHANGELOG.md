@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [Conventional Commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [2.6.2](https://github.com/izmir-open-data/izmir-open-data-js/compare/v2.6.1...v2.6.2) (2026-12-29)
+
+
+### Bug Fixes
+
+* **homebrew:** correct formula checksum for 2.6.1 ([#48](https://github.com/izmir-open-data/izmir-open-data-js/issues/48)) ([ee68555](https://github.com/izmir-open-data/izmir-open-data-js/commit/ee6855504599906ca9e31ac9f5c58cada593d63d))
+
 ## [2.6.1](https://github.com/izmir-open-data/izmir-open-data-js/compare/v2.6.0...v2.6.1) (2026-12-29)
 
 
