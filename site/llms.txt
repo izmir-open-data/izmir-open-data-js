@@ -6,13 +6,13 @@
 - Paket: `izmir-open-data-js` (npm), `izmir-cli` (Homebrew)
 - Lisans: Apache-2.0
 - Ortam: Node.js 22.12+ ve ESM destekli tarayıcı paketleyicileri. Yalnızca ESM.
-- GitHub: https://github.com/AtaCanYmc/izmir-open-data-js
-- Web Sitesi: https://atacanymc.github.io/izmir-open-data-js/
-- API Uç Noktaları: https://atacanymc.github.io/izmir-open-data-js/ENDPOINTS.html
-- Kod Örnekleri: https://atacanymc.github.io/izmir-open-data-js/EXAMPLES.html
-- CLI Kılavuzu: https://atacanymc.github.io/izmir-open-data-js/CLI.html
-- MCP Sunucusu: https://atacanymc.github.io/izmir-open-data-js/MCP.html
-- Resmi Şartnameler: https://atacanymc.github.io/izmir-open-data-js/specs/index.html
+- GitHub: https://github.com/izmir-open-data/izmir-open-data-js
+- Web Sitesi: https://izmir-open-data.github.io/izmir-open-data-js/
+- API Uç Noktaları: https://izmir-open-data.github.io/izmir-open-data-js/ENDPOINTS.html
+- Kod Örnekleri: https://izmir-open-data.github.io/izmir-open-data-js/EXAMPLES.html
+- CLI Kılavuzu: https://izmir-open-data.github.io/izmir-open-data-js/CLI.html
+- MCP Sunucusu: https://izmir-open-data.github.io/izmir-open-data-js/MCP.html
+- Resmi Şartnameler: https://izmir-open-data.github.io/izmir-open-data-js/specs/index.html
 
 ## Kurulum
 ```bash

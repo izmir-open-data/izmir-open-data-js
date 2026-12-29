@@ -6,14 +6,14 @@
 
 TypeScript and JavaScript client SDK, terminal CLI utility, and Model Context Protocol (MCP) server for the İzmir Metropolitan Municipality Open Data Portal API services.
 
-[![CI](https://github.com/AtaCanYmc/izmir-open-data-js/actions/workflows/ci.yml/badge.svg)](https://github.com/AtaCanYmc/izmir-open-data-js/actions/workflows/ci.yml)
-[![Pages Deployment](https://github.com/AtaCanYmc/izmir-open-data-js/actions/workflows/pages.yml/badge.svg)](https://github.com/AtaCanYmc/izmir-open-data-js/actions/workflows/pages.yml)
+[![CI](https://github.com/izmir-open-data/izmir-open-data-js/actions/workflows/ci.yml/badge.svg)](https://github.com/izmir-open-data/izmir-open-data-js/actions/workflows/ci.yml)
+[![Pages Deployment](https://github.com/izmir-open-data/izmir-open-data-js/actions/workflows/pages.yml/badge.svg)](https://github.com/izmir-open-data/izmir-open-data-js/actions/workflows/pages.yml)
 [![npm version](https://img.shields.io/npm/v/izmir-open-data-js.svg)](https://www.npmjs.com/package/izmir-open-data-js)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Node Version](https://img.shields.io/node/v/izmir-open-data-js.svg)](https://nodejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue.svg)](https://www.typescriptlang.org/)
 
-[English](README.en.md) | [Türkçe](README.md) | [Live Showcase Site](https://atacanymc.github.io/izmir-open-data-js/)
+[English](README.en.md) | [Türkçe](README.md) | [Live Showcase Site](https://izmir-open-data.github.io/izmir-open-data-js/)
 
 [![izmir-open-data-js launch video: 35 services, 260+ datasets, one city in 40 seconds.](https://img.youtube.com/vi/YiMzMLCQuxw/maxresdefault.jpg)](https://youtu.be/YiMzMLCQuxw)
 
@@ -26,7 +26,7 @@ TypeScript and JavaScript client SDK, terminal CLI utility, and Model Context Pr
 | Library | `import { IzmirAPI } from "izmir-open-data-js"` | 35 service namespaces, CKAN query builder, cache, retry, timeouts, typed errors, and GeoJSON conversion. |
 | CLI | `izmir-cli` (`izmir` via Homebrew) | `get`, `search`, `inspect`, `datastore`, `stats`, `health`, and `completion` commands with table, JSON, and CSV output. |
 | MCP server | `izmir-mcp` | 7 tools for the CKAN catalog, Datastore queries, nearby stop lookup, and service methods. |
-| Agent skills | `npx skills add AtaCanYmc/izmir-open-data-js` | 5 skills for the SDK, CKAN, GeoJSON, public transit, and MCP operations. |
+| Agent skills | `npx skills add izmir-open-data/izmir-open-data-js` | 5 skills for the SDK, CKAN, GeoJSON, public transit, and MCP operations. |
 
 ### Compatibility
 
@@ -48,8 +48,8 @@ TypeScript and JavaScript client SDK, terminal CLI utility, and Model Context Pr
 | [Official Specifications](docs/specs/README.md) | Web service specifications from municipal departments. |
 | [Agent Skills](skills/README.md) | Skill packages for coding agents. |
 | [Roadmap](ROADMAP.md) and [Changelog](CHANGELOG.md) | Release goals and published changes. |
-| [Wiki](https://github.com/AtaCanYmc/izmir-open-data-js/wiki) | Guides for installation, the CKAN workflow, CLI recipes, MCP setup, and troubleshooting (Turkish). |
-| [Website](https://atacanymc.github.io/izmir-open-data-js/) | Live playground, endpoint catalog, CLI, and MCP pages. |
+| [Wiki](https://github.com/izmir-open-data/izmir-open-data-js/wiki) | Guides for installation, the CKAN workflow, CLI recipes, MCP setup, and troubleshooting (Turkish). |
+| [Website](https://izmir-open-data.github.io/izmir-open-data-js/) | Live playground, endpoint catalog, CLI, and MCP pages. |
 
 ---
 
@@ -189,7 +189,7 @@ For tool schemas and stdio configurations, see [docs/MCP.md](docs/MCP.md).
 Install the bundled multi-purpose Agent Skills ([skills/README.md](skills/README.md)) for coding agents:
 
 ```bash
-npx skills add AtaCanYmc/izmir-open-data-js
+npx skills add izmir-open-data/izmir-open-data-js
 ```
 
 ### 4. Advanced Features (Cache, Retry, CKAN Query Builder, GeoJSON)

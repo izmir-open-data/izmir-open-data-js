@@ -44,11 +44,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AtaCanYmc/izmir-open-data-js.git"
+    "url": "git+https://github.com/izmir-open-data/izmir-open-data-js.git"
   },
-  "homepage": "https://github.com/AtaCanYmc/izmir-open-data-js#readme",
+  "homepage": "https://github.com/izmir-open-data/izmir-open-data-js#readme",
   "bugs": {
-    "url": "https://github.com/AtaCanYmc/izmir-open-data-js/issues"
+    "url": "https://github.com/izmir-open-data/izmir-open-data-js/issues"
   },
   "files": [
     "dist"

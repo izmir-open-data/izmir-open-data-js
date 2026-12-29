@@ -2,7 +2,7 @@ User-agent: *
 Allow: /
 
 # Sitemaps
-Sitemap: https://atacanymc.github.io/izmir-open-data-js/sitemap.xml
+Sitemap: https://izmir-open-data.github.io/izmir-open-data-js/sitemap.xml
 
 # AI & LLM Search Engine Agents
 User-agent: GPTBot

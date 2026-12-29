@@ -4,7 +4,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Yeni uç nokta, veri seti veya özellik önerileri. Kesinleşmiş ve uygulanabilir istekler için [feature request](https://github.com/AtaCanYmc/izmir-open-data-js/issues/new/choose) açabilirsiniz.
+        Yeni uç nokta, veri seti veya özellik önerileri. Kesinleşmiş ve uygulanabilir istekler için [feature request](https://github.com/izmir-open-data/izmir-open-data-js/issues/new/choose) açabilirsiniz.
         Propose new endpoints, datasets, or features.
   - type: dropdown
     id: kind

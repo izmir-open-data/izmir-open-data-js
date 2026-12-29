@@ -6,14 +6,14 @@
 
 İzmir Büyükşehir Belediyesi Açık Veri Portalı API servisleri için geliştirilmiş TypeScript ve JavaScript istemci kütüphanesi, terminal CLI aracı ve Model Context Protocol (MCP) sunucusu.
 
-[![CI](https://github.com/AtaCanYmc/izmir-open-data-js/actions/workflows/ci.yml/badge.svg)](https://github.com/AtaCanYmc/izmir-open-data-js/actions/workflows/ci.yml)
-[![Pages Deployment](https://github.com/AtaCanYmc/izmir-open-data-js/actions/workflows/pages.yml/badge.svg)](https://github.com/AtaCanYmc/izmir-open-data-js/actions/workflows/pages.yml)
+[![CI](https://github.com/izmir-open-data/izmir-open-data-js/actions/workflows/ci.yml/badge.svg)](https://github.com/izmir-open-data/izmir-open-data-js/actions/workflows/ci.yml)
+[![Pages Deployment](https://github.com/izmir-open-data/izmir-open-data-js/actions/workflows/pages.yml/badge.svg)](https://github.com/izmir-open-data/izmir-open-data-js/actions/workflows/pages.yml)
 [![npm version](https://img.shields.io/npm/v/izmir-open-data-js.svg)](https://www.npmjs.com/package/izmir-open-data-js)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Node Version](https://img.shields.io/node/v/izmir-open-data-js.svg)](https://nodejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue.svg)](https://www.typescriptlang.org/)
 
-[Türkçe](README.md) | [English](README.en.md) | [Canlı Tanıtım Ekranı](https://atacanymc.github.io/izmir-open-data-js/)
+[Türkçe](README.md) | [English](README.en.md) | [Canlı Tanıtım Ekranı](https://izmir-open-data.github.io/izmir-open-data-js/)
 
 [![izmir-open-data-js tanıtım videosu: 40 saniyede 35 servis, 260+ veri seti, tek şehir.](https://img.youtube.com/vi/YiMzMLCQuxw/maxresdefault.jpg)](https://youtu.be/YiMzMLCQuxw)
 
@@ -26,7 +26,7 @@
 | Kütüphane | `import { IzmirAPI } from "izmir-open-data-js"` | 35 servis ad alanı, CKAN sorgu oluşturucu, önbellek, retry, zaman aşımı, tip güvenli hatalar ve GeoJSON dönüştürücü. |
 | CLI | `izmir-cli` (Homebrew ile `izmir`) | `get`, `search`, `inspect`, `datastore`, `stats`, `health` ve `completion` komutları; tablo, JSON ve CSV çıktısı. |
 | MCP sunucusu | `izmir-mcp` | CKAN kataloğu, Datastore sorguları, yakın durak araması ve servis metotları için 7 araç. |
-| Ajan skilleri | `npx skills add AtaCanYmc/izmir-open-data-js` | SDK, CKAN, GeoJSON, toplu ulaşım ve MCP işletimi için 5 skill. |
+| Ajan skilleri | `npx skills add izmir-open-data/izmir-open-data-js` | SDK, CKAN, GeoJSON, toplu ulaşım ve MCP işletimi için 5 skill. |
 
 ### Uyumluluk
 
@@ -48,8 +48,8 @@
 | [Resmi Şartnameler](docs/specs/README.md) | Belediye birimlerinin web servis şartnameleri. |
 | [Ajan Skilleri](skills/README.md) | Kodlama ajanları için skill paketleri. |
 | [Yol Haritası](ROADMAP.md) ve [Değişiklik Günlüğü](CHANGELOG.md) | Sürüm hedefleri ve yayımlanan değişiklikler. |
-| [Wiki](https://github.com/AtaCanYmc/izmir-open-data-js/wiki) | Kurulum, CKAN iş akışı, CLI tarifleri, MCP kurulumu ve sorun giderme kılavuzları. |
-| [Web sitesi](https://atacanymc.github.io/izmir-open-data-js/) | Canlı deneme alanı, uç nokta kataloğu, CLI ve MCP sayfaları. |
+| [Wiki](https://github.com/izmir-open-data/izmir-open-data-js/wiki) | Kurulum, CKAN iş akışı, CLI tarifleri, MCP kurulumu ve sorun giderme kılavuzları. |
+| [Web sitesi](https://izmir-open-data.github.io/izmir-open-data-js/) | Canlı deneme alanı, uç nokta kataloğu, CLI ve MCP sayfaları. |
 
 ---
 
@@ -189,7 +189,7 @@ Entegrasyon şemaları ve sunucu araçları için [MCP Dokümantasyonu](docs/MCP
 Kodlama ajanları için hazır çok amaçlı skilleri ([skills/README.md](skills/README.md)) tek komutla kurabilirsiniz:
 
 ```bash
-npx skills add AtaCanYmc/izmir-open-data-js
+npx skills add izmir-open-data/izmir-open-data-js
 ```
 
 ### 4. Gelişmiş Özellikler (Önbellek, Retry, CKAN Sorgu Oluşturucu, GeoJSON)
